@@ -11,16 +11,21 @@ This repository contains a PyPSA model of the Dutch energy system, used to explo
 Individual/
 ├── FinalModel/
 │   ├── energy_model/
-│   ├── input_databases/
-│   │   └── default/
+│   │   ├── __pycache__
+│   │   ├── __init__.py
+│   │   ├── model.py
+│   │   ├── postprocessing.py
+│   │   └── preprocessing.py
+│   ├── input_databases/default
+│   │   ├── demand.xlsx
+│   │   ├── supply.xlsx
+│   │   └── technologies.xlsx
 │   ├── results/
 │   │   ├── temporal_scenarios/
 │   │   ├── visualisations/
 │   │   └── solver_run.log
 │   ├── interface.ipynb
 │   └── visualisations.ipynb
-├── OLD/
-│   └── P06/
 ├── Final_report.pdf
 ├── group-mt-env.yml
 └── README.md
