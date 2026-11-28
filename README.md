@@ -35,7 +35,7 @@ The interface notebook is where you can run the model. Model run outputs are sto
 
 ## Model structure
 
-The final report, containing model assumptions, limitations, and main takeaways is included as "Final_report.pdf". This si also where you can find the model topology, and information about the model implementation. For further information on PyPSA, see https://docs.pypsa.org/latest/
+The final report, containing model assumptions, limitations, and main takeaways is included as "Final_report.pdf". This is also where you can find the model topology, and information about the model implementation. For further information on PyPSA, see https://docs.pypsa.org/latest/
 
 ## Setup
 
