@@ -5,7 +5,6 @@ Modelling for Transitions, University of Amsterdam
 
 This repository contains a PyPSA model of the Dutch energy system, used to explore how heat pump investment subsidies and carbon pricing influence industrial heat electrification and decarbonisation between 2020 and 2050. The model builds on an earlier group assignment with Rosa Muilu, Sabrina Liu and Sabine Whittman. That project examined the transition from steam methane reforming (SMR) to water electrolysis for hydrogen production under different assumptions about gas prices, electrolyser capital costs and carbon prices. In this individual extension, I represent industrial heat demand in greater detail by splitting the original high-temperature demand category into two segments: high-temperature processes, such as steelmaking, and low-to-medium-temperature processes, such as food processing. I then use scenario analysis to examine how heat pump investment subsidies and carbon pricing affect technology investment and the supply of industrial heat.
 
-## Repo structure
 ## Repository structure
 
 ```text
